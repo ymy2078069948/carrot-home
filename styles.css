@@ -14411,3 +14411,137 @@ body.hearth-dv-resizing {
 body.carrot-home-tooltip-quiet .tooltip.carrot-home-tooltip {
   display: none;
 }
+
+
+/* ---- Carrot Home × bz Quick Dock ---- */
+.carrot-bz-dock {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 14px 0;
+  padding: 8px 12px;
+  border-radius: var(--hearth-card-radius, 14px);
+  background: color-mix(in srgb, var(--background-primary) 72%, transparent);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid color-mix(in srgb, var(--background-modifier-border) 80%, transparent);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.035);
+}
+
+.carrot-bz-dock.is-expanded {
+  align-items: flex-start;
+}
+
+.carrot-bz-dock-head {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.carrot-bz-dock-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--interactive-accent) 28%, transparent);
+  background: color-mix(in srgb, var(--interactive-accent) 12%, transparent);
+  color: var(--interactive-accent);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms ease, transform 140ms ease;
+}
+
+.carrot-bz-dock-badge:hover {
+  background: color-mix(in srgb, var(--interactive-accent) 20%, transparent);
+  transform: translateY(-1px);
+}
+
+.carrot-bz-dock-badge-icon,
+.carrot-bz-pill-icon,
+.carrot-bz-dock-toggle-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 14px;
+  height: 14px;
+}
+
+.carrot-bz-dock-badge-icon svg,
+.carrot-bz-pill-icon svg,
+.carrot-bz-dock-toggle-icon svg {
+  width: 14px;
+  height: 14px;
+}
+
+.carrot-bz-dock-pills {
+  flex: 1 1 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.carrot-bz-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid color-mix(in srgb, var(--background-modifier-border) 75%, transparent);
+  background: color-mix(in srgb, var(--background-secondary) 78%, transparent);
+  color: var(--text-normal);
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 140ms ease, background 140ms ease, transform 140ms ease, color 140ms ease;
+}
+
+.carrot-bz-pill-icon {
+  color: var(--bz-accent, var(--interactive-accent));
+}
+
+.carrot-bz-pill:hover {
+  border-color: color-mix(in srgb, var(--bz-accent, var(--interactive-accent)) 55%, transparent);
+  background: color-mix(in srgb, var(--bz-accent, var(--interactive-accent)) 12%, var(--background-primary));
+  transform: translateY(-1px);
+}
+
+.carrot-bz-pill.is-unavailable {
+  opacity: 0.45;
+}
+
+.carrot-bz-dock-toggle {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 9px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 12px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 140ms ease, color 140ms ease;
+}
+
+.carrot-bz-dock-toggle:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+@media (max-width: 680px) {
+  .carrot-bz-dock {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
